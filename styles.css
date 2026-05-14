@@ -1,0 +1,45 @@
+/* text and heading font size */
+:root {
+  --heading-multiplier: 1.25;
+  --txt-s: clamp(0.875rem, calc(0.1878vw + 0.831rem), 1rem);
+  --text-m: clamp(0.9375rem, calc(0.2817vw + 0.8715rem), 1.125rem);
+  --h1: calc(var(--h2) * var(--heading-multiplier));
+  --h2: calc(var(--h3) * var(--heading-multiplier));
+  --h3: calc(var(--h4) * var(--heading-multiplier));
+  --h4: clamp(0.9216rem, calc(0.5384vw + 0.7954rem), 1.28rem);
+}
+/* gap and spacing */
+:root {
+  --gutter: clamp(2rem, calc(3.0047vw + 1.2958rem), 4rem);
+}
+@font-face {
+  font-family: "Bai Jamjuree";
+  src: url(assets/fonts/BaiJamjuree-Regular.ttf) format(truetype);
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Bai Jamjuree";
+  src: url(assets/fonts/BaiJamjuree-Medium.ttf) format(truetype);
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Bai Jamjuree";
+  src: url(assets/fonts/BaiJamjuree-SemiBold.ttf) format(truetype);
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Bai Jamjuree";
+  src: url(assets/fonts/BaiJamjuree-Bold.ttf) format(truetype);
+  font-weight: 700;
+  font-style: normal;
+}
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
