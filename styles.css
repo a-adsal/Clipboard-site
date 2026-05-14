@@ -7,10 +7,27 @@
   --h2: calc(var(--h3) * var(--heading-multiplier));
   --h3: calc(var(--h4) * var(--heading-multiplier));
   --h4: clamp(0.9216rem, calc(0.5384vw + 0.7954rem), 1.28rem);
+  --site-font: "Bai Jamjuree", arial, sans-serif;
 }
 /* gap and spacing */
 :root {
+  --spacing-multiplier: 1.25;
   --gutter: clamp(2rem, calc(3.0047vw + 1.2958rem), 4rem);
+  --padding-block-s: calc(var(--padding-block-m) / var(--spacing-multiplier));
+  --padding-block-m: clamp(3rem, calc(4.507vw + 1.9437rem), 6rem);
+  --padding-block-l: calc(var(--padding-block-m) * var(--spacing-multiplier));
+  --gap-s: calc(var(--gap-m) / var(--spacing-multiplier));
+  --gap-m: clamp(1rem, calc(1.5023vw + 0.6479rem), 2rem);
+  --gap-l: calc(var(--gap-m) * var(--spacing-multiplier));
+}
+/* colors */
+:root {
+  --clr-primary--400: hsl(233, 100%, 69%);
+  --clr-primary--300: hsl(233, 100%, 80%);
+  --clr-accent--400: hsl(171, 66%, 44%);
+  --clr-accent--300: hsl(171, 66%, 55%);
+  --clr-neutral-700: hsl(210, 10%, 33%);
+  --clr-neutral-500: hsl(201, 11%, 66%);
 }
 @font-face {
   font-family: "Bai Jamjuree";
@@ -36,10 +53,46 @@
   font-weight: 700;
   font-style: normal;
 }
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+ul,
+li,
+figure,
+img {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--site-font);
+}
+img {
+  display: block;
+  inline-size: auto;
+  max-inline-size: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+p,
+a,
+li {
+  text-wrap: pretty;
+}
 .attribution {
-  font-size: 0.6875rem;
+  font-size: var(--txt-s);
   text-align: center;
 }
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--clr-primary--400);
 }
