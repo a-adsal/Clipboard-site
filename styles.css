@@ -28,15 +28,15 @@
   --clr-accent--500: hsl(171, 66%, 33%);
   --clr-accent--400: hsl(171, 66%, 44%);
   --clr-accent--300: hsl(171, 66%, 55%);
-  --clr-neutral-700: hsl(210, 10%, 33%);
-  --clr-neutral-500: hsl(201, 11%, 66%);
+  --clr-neutral--700: hsl(210, 10%, 33%);
+  --clr-neutral--500: hsl(201, 11%, 66%);
 }
 /* button */
 :root {
   /* buttons defualt colors */
-  --btn-clr-hard-shadow: var(--clr-neutral-700);
-  --btn-clr-soft-shadow: var(--clr-neutral-500);
-  --btn-clr-bg: var(--clr-neutral-500);
+  --btn-clr-hard-shadow: var(--clr-neutral--700);
+  --btn-clr-soft-shadow: var(--clr-neutral--500);
+  --btn-clr-bg: var(--clr-neutral--500);
   /* buttons spacing */
   --btn-padding-inline-m: 1em;
   --btn-padding-block-m: 0.5em;
@@ -47,24 +47,28 @@
   src: url(assets/fonts/BaiJamjuree-Regular.ttf) format(truetype);
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 @font-face {
   font-family: "Bai Jamjuree";
   src: url(assets/fonts/BaiJamjuree-Medium.ttf) format(truetype);
   font-weight: 500;
   font-style: normal;
+  font-display: swap;
 }
 @font-face {
   font-family: "Bai Jamjuree";
   src: url(assets/fonts/BaiJamjuree-SemiBold.ttf) format(truetype);
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 @font-face {
   font-family: "Bai Jamjuree";
   src: url(assets/fonts/BaiJamjuree-Bold.ttf) format(truetype);
   font-weight: 700;
   font-style: normal;
+  font-display: swap;
 }
 body,
 h1,
@@ -102,7 +106,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: var(--clr-neutral-700);
+  color: var(--clr-neutral--700);
   text-wrap: balance;
 }
 h1 {
@@ -125,7 +129,7 @@ li {
   text-wrap: pretty;
 }
 p {
-  color: var(--clr-neutral-500);
+  color: var(--clr-neutral--500);
   max-inline-size: 75ch;
 }
 section {
@@ -200,35 +204,36 @@ section {
   justify-content: center;
   text-align: center;
   max-inline-size: 65ch;
-  margin-inline:auto;
+  margin-inline: auto;
 }
 .features__content-wrapper {
   display: grid;
+  justify-content: center;
   gap: var(--gap-l);
-  :has(> &) {
+  div:has(> &) {
     container-type: inline-size;
     container-name: features-content-wrapper;
   }
   @container features-content-wrapper (width >= 50rem) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+
     .features__card-wrapper:not(:has(> figure)) {
       text-align: left;
       align-items: start;
       max-inline-size: 45ch;
     }
   }
-  .features__img-wrapper {
-    display: grid;
-    justify-content: space-evenly;
-    /* align-items: center; */
-    max-inline-size: 40rem;
-  }
 }
+
+.features__img-wrapper {
+  max-inline-size: clamp(18rem, calc(33.0516vw + 10.2535rem), 40rem);
+}
+
 .features__list {
   display: grid;
   justify-content: center;
   gap: var(--gap-s);
-  :has(> &) {
+  div:has(> &) {
     container-type: inline-size;
   }
   @container (width >=52rem) {
@@ -266,13 +271,11 @@ section {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
-    
   }
 }
 .footer-main {
   background-color: hsl(0 0% 95%);
   padding-block: calc(var(--gutter) / 3);
-
 }
 .footer-main__container {
   display: flex;
@@ -289,12 +292,12 @@ section {
   }
   @media (width <= 40rem) {
     flex-direction: column;
-    
   }
 }
 .social-links__list {
   display: flex;
   gap: var(--gap-s);
+  align-items: center;
 }
 .nav__list {
   display: grid;
@@ -307,11 +310,15 @@ section {
 }
 .nav__item {
   font-size: var(--txt-s);
-  color: var(--clr-neutral-700);
+  color: var(--clr-neutral--700);
 }
 .social-links__link {
-  /* footer icons */
+  --clr-icon: var(--clr-neutral--700);
+  &:hover {
+    --clr-icon: var(--clr-accent--400);
+  }
 }
+
 .attribution {
   font-size: var(--txt-s);
   text-align: center;
