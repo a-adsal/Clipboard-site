@@ -136,8 +136,34 @@ section {
   padding-inline: var(--gutter);
   padding-block: var(--padding-block-m);
 }
-.footer-main {
+.footer-main,header {
   padding-inline: var(--gutter);
+}
+header {
+  padding-block: calc(var(--gutter)/3);
+  .header-main__container {
+  display: flex;
+  flex:1;
+  justify-content: space-between;
+  gap: calc(var(--gap-l)*2);
+  align-items: center;
+}
+}
+
+.nav-main__list {
+  display: flex;
+  gap: calc(var(--gap-l)*1.5);
+}
+.nav-main__item a {
+  font-weight: 600;
+  color: var(--clr-neutral--700);
+  text-decoration: none;
+  &:hover {
+    color: var(--clr-accent--400);
+  }
+}
+.header-main__logo {
+  max-inline-size: 4em;
 }
 .hero {
   position: relative;
