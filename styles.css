@@ -310,7 +310,17 @@ section {
 }
 .nav__item {
   font-size: var(--txt-s);
-  color: var(--clr-neutral--700);
+  text-transform: capitalize;
+  &:first-child {
+    text-transform: uppercase;
+  }
+  & > a {
+    text-decoration: none;
+    color: var(--clr-neutral--700);
+    &:hover {
+      color: var(--clr-accent--400);
+    }
+  }
 }
 .social-links__link {
   --clr-icon: var(--clr-neutral--700);
