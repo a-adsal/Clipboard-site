@@ -15,9 +15,6 @@ This is a solution to the [Clipboard landing page challenge on Frontend Mentor](
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -30,7 +27,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./screenshout.png)
 
 ### Links
 
@@ -124,11 +121,3 @@ it flexible becouse the ```csscontainer-type:inline-size``` will be added to the
 - github - [a-adsal](https://www.github.com/a-adsal)
 - Frontend Mentor - [@a-adsal](https://www.frontendmentor.io/profile/a-adsal)
 
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
