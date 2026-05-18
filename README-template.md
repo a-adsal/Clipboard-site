@@ -51,52 +51,79 @@ Users should be able to:
 
 - deep understainding of container querys.
 - I got much more comfortable to use a bit more advanced css selector tecnueqes.
-- I build my first responsive navigation bar and it was much easier than expected (you can access it in on the "navbar" brach of the project). 
+- I build my first responsive navigation bar and it was much easier than expected (you can access it on the "navbar" brach of the project). 
 
 I am proud of this component card layout, it is adapt depened on what type of content it have and based on the size of the parent container.
 it flexible becouse the ```csscontainer-type:inline-size``` will be added to the parent from the chield item wich make things much more transformable and adabptble in other projects.
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
+
 ```css
-.proud-of-this-css {
-  color: papayawhip;
+.features__content-wrapper {
+  display: grid;
+  justify-content: center;
+  gap: var(--gap-l);
+  div:has(> &) {
+    container-type: inline-size;
+    container-name: features-content__wrapper;
+  }
+  @container features-content__wrapper (width >= 50rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.features__img-wrapper {
+  max-inline-size: clamp(18rem, calc(33.0516vw + 10.2535rem), 40rem);
+}
+
+.features__list {
+  display: grid;
+  justify-content: center;
+  gap: var(--gap-s);
+  div:has(> &) {
+    container-type: inline-size;
+  }
+  @container (width >=52rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.features__card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-inline-size: 35ch;
+  gap: calc(var(--gap-s) / 2);
+  > figure {
+    order: -1;
+  }
+  @container features-content__wrapper (width >= 50rem) {
+    &:not(:has(> figure)) {
+      text-align: left;
+      align-items: start;
+      max-inline-size: 45ch;
+    }
+  }
 }
 ```
 
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
-
 ### Continued development
-
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+- More readable CSS (clean code, better ways to refine it).
+- Having a better approach to a "component workflow" suitable for web development.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- [Container Queries, by Kevin Geary](https://www.youtube.com/watch?v=yim57ZtS_IU&list=PLBpy-YllkBayfAi3Hc7VfAI2pqQN6Aj3Q&index=49&pp=iAQB) - I don't think there is a better video to handle this subject for a beginner.
+- [CSS Popover + Anchor Positioning is Magical, by Kevin Powell](https://www.youtube.com/watch?v=DNXEORSk4GU) - This helped handle mobile sidebar navigation without JS (it is avilable in the navbar branch).
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+- Some Q&As about browser support for the popover attribute.
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- github - [a-adsal](https://www.github.com/a-adsal)
+- Frontend Mentor - [@a-adsal](https://www.frontendmentor.io/profile/a-adsal)
+
 
 **Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
 
