@@ -12,19 +12,27 @@
       href="./images/favicon-32x32.png"
     >
     <title>Frontend Mentor | Clipboard landing page</title>
+
   </head>
   <body>
-    <header class="header__main">
+    <header class="header-main">
       <div class="container header-main__container">
-       <a href="/" class="header-main__nav-home__link" aria-label="Home"
-        ><img src="assets/images/logo.svg" alt="ClipIt" class="header-main__logo">
-          </a>
         <nav class="nav-main" aria-label="primary">
-            <ul class="nav-main__list">
+            <ul class="nav-main__list nav-main__sidebar" >
+              <li class="nav-main__item sidebar--close" onclick="closeSidebar()"><a aria-label="close menu" href="#"><svg xmlns="http://www.w3.org/2000/svg" height="1.5em" viewBox="0 -960 960 960" width="1.5em" fill="var(--clr-neutral--700)"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
               <li class="nav-main__item"><a href="#">features</a></li>
-              <li class="nav-main__item"><a href="#">Devices</a></li>
-              <li class="nav-main__item"><a href="#">Workflow</a></li>
-              <li class="nav-main__item"><a href="#">Partners</a></li>
+              <li class="nav-main__item"><a href="#">devices</a></li>
+              <li class="nav-main__item"><a href="#">workflow</a></li>
+              <li class="nav-main__item"><a href="#">partners</a></li>
+            </ul>
+                 <ul class="nav-main__list"><li class="nav-main__item nav-main__logo-wrapper"><a href="/" aria-label="Home"
+        ><img src="assets/images/logo.svg" alt="ClipIt" class="nav-main__logo">
+          </a></li>
+              <li class="nav-main__item hide--mobile"><a href="#">features</a></li>
+              <li class="nav-main__item hide--mobile"><a href="#">devices</a></li>
+              <li class="nav-main__item hide--mobile"><a href="#">workflow</a></li>
+              <li class="nav-main__item hide--mobile"><a href="#">partners</a></li>
+              <li class="nav-main__item sidebar--open hide--desktop" onclick="showSidebar()" ><a aria-label="open menu" href="#"><svg xmlns="http://www.w3.org/2000/svg" height="1.5em" viewBox="0 -960 960 960" width="1.5em" fill="var(--clr-neutral--700)"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
             </ul>
           </nav>
           </div>
@@ -271,11 +279,11 @@
           </figure>
           <nav class="footer-main__nav" aria-label="footer">
             <ul class="nav__list">
-              <li class="nav__item">FAQs</li>
-              <li class="nav__item">Contact Us</li>
-              <li class="nav__item">Privacy Policy</li>
-              <li class="nav__item">Install Guide</li>
-              <li class="nav__item">Press Kit</li>
+              <li class="nav__item"><a href="#" class="nav__link">faqs</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">contact us</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">Privacy Policy</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">Install Guide</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">Install Guide</a></li>
             </ul>
           </nav>
           <ul class="social-links__list">
@@ -330,5 +338,15 @@
         </div>
       </div>
     </footer>
+        <script>
+      function showSidebar() {
+        const sidebar = document.querySelector('.nav-main__sidebar')
+        sidebar.style.display = "flex"
+      }
+            function closeSidebar() {
+        const sidebar = document.querySelector('.nav-main__sidebar')
+        sidebar.style.display = "none"
+      }
+    </script>
   </body>
 </html>
