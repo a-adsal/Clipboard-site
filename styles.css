@@ -244,14 +244,13 @@ section {
   > figure {
     order: -1;
   }
-    @container features-content__wrapper (width >= 50rem) {
-          &:not(:has(> figure)) {
+  @container features-content__wrapper (width >= 50rem) {
+    &:not(:has(> figure)) {
       text-align: left;
       align-items: start;
       max-inline-size: 45ch;
     }
   }
-
 }
 .devices {
   gap: var(--gap-l);
