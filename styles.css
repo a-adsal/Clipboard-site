@@ -212,16 +212,10 @@ section {
   gap: var(--gap-l);
   div:has(> &) {
     container-type: inline-size;
-    container-name: features-content-wrapper;
+    container-name: features-content__wrapper;
   }
-  @container features-content-wrapper (width >= 50rem) {
+  @container features-content__wrapper (width >= 50rem) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    .features__card-wrapper:not(:has(> figure)) {
-      text-align: left;
-      align-items: start;
-      max-inline-size: 45ch;
-    }
   }
 }
 
@@ -250,6 +244,14 @@ section {
   > figure {
     order: -1;
   }
+    @container features-content__wrapper (width >= 50rem) {
+          &:not(:has(> figure)) {
+      text-align: left;
+      align-items: start;
+      max-inline-size: 45ch;
+    }
+  }
+
 }
 .devices {
   gap: var(--gap-l);
