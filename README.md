@@ -114,7 +114,7 @@ it flexible becouse the ```csscontainer-type:inline-size``` will be added to the
 ### AI Collaboration
 
 - Some Q&As about browser support for the popover attribute.
-
+- JS code to auto-hide the mobile navigation bar after clicking on a menu link (I have no knowledge of JS).
 
 ## Author
 
